@@ -350,8 +350,6 @@ Before permanent adoption, use anonymized vote shares for independent audit and 
 
 [5] Patterson, H. D. and Thompson, R. (1971). Recovery of inter-block information when block sizes are unequal. Biometrika, 58(3), 545-554. Background for REML.
 
-[6] OpenAI Codex. Generative-AI assistance in research, modeling, code, checks, interpretation and drafting during this session. Exact backend model identifier was not independently exposed. See appended disclosure.
-
 Primary-source details and hashes: references/official_sources.md and input_manifest.json. The live general instructions page already describes 2027, so it is not used as evidence of all 2026 requirements. Original materials retain their rights.
 
 ~~~text
@@ -363,5 +361,3 @@ python src/build_reports.py
 ~~~
 
 Seeds: 20260201 for baseline estimates, 20260202 for transition scenarios, 20260203 for policy bootstrap and alternative priors. The archive includes all estimates, conditional draws, season comparisons, controversy thresholds, regression tables, 150 policy candidates and independent validation.
-
-This main report has 18 pages including the one-page memo and references. The next page is AI disclosure outside that count. No official submission or complete contest interaction-log certification is represented.
