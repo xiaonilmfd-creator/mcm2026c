@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "verified_at_utc": "2026-12-25T10:24:10.958380+00:00",
+  "source_owner": "COMAP",
+  "notes": [
+    "SHA256 values refer to exact downloaded response bytes, not normalized or cleaned data.",
+    "The current instructions.php page is for 2027, so it is not evidence of all 2026-specific submission details.",
+    "Contest_AI_Policy.pdf is the v102025 edition linked directly in the 2026 problem PDF.",
+    "Official documents and data retain their original attribution; this manifest does not grant a license."
+  ],
+  "files": [
+    {
+      "path": "data/raw/2026_MCM_Problem_C.pdf",
+      "source_url": "https://www.contest.comap.com/undergraduate/contests/mcm/contests/2026/problems/2026_MCM_Problem_C.pdf",
+      "role": "official_problem",
+      "media_type": "application/pdf",
+      "size_bytes": 345621,
+      "sha256": "f3c31a1128b5571f392046cea0cd64320a8b6e2617c1857114fa55f6966ce681",
+      "retrieved_on": "2026-12-25"
+    },
+    {
+      "path": "data/raw/2026_MCM_Problem_C_Data.csv",
+      "source_url": "https://www.contest.comap.com/undergraduate/contests/mcm/contests/2026/problems/2026_MCM_Problem_C_Data.csv",
+      "role": "official_data",
+      "media_type": "text/csv",
+      "size_bytes": 90002,
+      "sha256": "ea99caec6ea243bdb450a1971a95ba8a95701a93be7ff29f0ba3c57d72ddff52",
+      "retrieved_on": "2026-12-25"
+    },
+    {
+      "path": "references/2026_problem_index.html",
+      "source_url": "https://www.contest.comap.com/undergraduate/contests/mcm/contests/2026/problems/",
+      "role": "official_problem_index",
+      "media_type": "text/html",
+      "size_bytes": 6963,
+      "sha256": "a991943f50feb9058c6f9fd08a0e04b7c07790c81195e9aba53a7c7a4acb7f7b",
+      "retrieved_on": "2026-12-25"
+    },
+    {
+      "path": "references/Contest_AI_Policy.pdf",
+      "source_url": "https://www.contest.comap.com/undergraduate/contests/mcm/flyer/Contest_AI_Policy.pdf",
+      "role": "official_ai_policy_linked_by_problem",
+      "media_type": "application/pdf",
+      "size_bytes": 232796,
+      "sha256": "d6272d6aabeff5cccfcda0554277ed569db4e8f4d855e0dd24b8b2ecd9b32331",
+      "retrieved_on": "2026-12-25"
+    },
+    {
+      "path": "references/contest_instructions.html",
+      "source_url": "https://www.contest.comap.com/undergraduate/contests/mcm/instructions.php",
+      "role": "current_rules_not_2026_historical_rules",
+      "media_type": "text/html",
+      "size_bytes": 92915,
+      "sha256": "c3fbdbfeabaee3197e230f55118d1bf0ee14acefd8e560d8920bd7d147c8c2a7",
+      "retrieved_on": "2026-12-25"
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+celebrity_name,ballroom_partner,celebrity_industry,celebrity_homestate,celebrity_homecountry/region,celebrity_age_during_season,placement,results,entry_id,season,week,judge_total,eliminated,withdrawn,departure_source,ambiguous_departure,era,final,n_alive,season_weeks
+Joey McIntyre,Ashly DelGrosso,Singer/Rapper,Massachusetts,United States,32,3,3rd Place,4,1,5,22.5,True,False,scored_roster_departure_place_label,False,rank,False,3,6
+Joey Lawrence,Edyta Sliwinska,Actor/Actress,Pennsylvania,United States,30,3,3rd Place,19,3,9,29.5,True,False,scored_roster_departure_place_label,False,percent,False,3,10
+Diana Nyad,Henry Byalikov,Athlete,New York,United States,64,12,Eliminated Week 2,204,18,1,18.0,False,False,timing_conflict_excluded,True,percent,False,12,10

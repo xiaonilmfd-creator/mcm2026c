@@ -1,0 +1,19 @@
+{
+  "official_rank_example": true,
+  "official_percent_example": true,
+  "max_simplex_sum_error": 6.661338147750939e-16,
+  "max_percent_inequality_violation": 0.0,
+  "rank_constraint_failures": 0,
+  "panel_unique": true,
+  "complete_entries": true,
+  "unexplained_roster_transitions": 0,
+  "s27_final_rank_permutations_examined": 24,
+  "s27_final_rank_champion_feasible_permutations": 0,
+  "s27_final_judge_totals": {
+    "Evanna Lynch": 30.0,
+    "Milo Manheim": 30.0,
+    "Bobby Bones": 27.0,
+    "Alexis Ren": 28.5
+  },
+  "all_numeric_finite": true
+}
