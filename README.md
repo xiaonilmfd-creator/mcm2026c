@@ -45,7 +45,6 @@ figures/        六张论文图
 src/            下载、分析、验证、报告生成代码
 references/     官方来源核验、用户原思路、方法修正
 input_manifest.json   官方输入原字节校验与来源
-AI_USE_REPORT.md      AI 用途及交互记录边界
 publish_github.ps1    GitHub 创建/推送/远程 commit 校验
 ~~~
 
