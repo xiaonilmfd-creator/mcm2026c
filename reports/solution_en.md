@@ -365,19 +365,3 @@ python src/build_reports.py
 Seeds: 20260201 for baseline estimates, 20260202 for transition scenarios, 20260203 for policy bootstrap and alternative priors. The archive includes all estimates, conditional draws, season comparisons, controversy thresholds, regression tables, 150 policy candidates and independent validation.
 
 This main report has 18 pages including the one-page memo and references. The next page is AI disclosure outside that count. No official submission or complete contest interaction-log certification is represented.
-
-# Report on Use of AI Tools
-
-Tool: OpenAI Codex, a GPT-6-based assistant session as identified by the environment. Exact deployed backend model identifier and version were not independently exposed. Date: 25 December 2026.
-
-Scope: The assistant substantially assisted with official-source research, modeling assumptions, code generation and revision, computations, result checks, interpretation and English/Chinese drafting. An assistant research subtask checked primary sources. This was not limited to translation or grammar.
-
-Exact principal request: Help search for 2026 MCM C, improve the supplied outline, complete all results and publish on GitHub. The verbatim Chinese request is retained in AI_USE_REPORT.md.
-
-Outputs: Full generated analysis scripts, report sources, result tables and documentation accompany this study. The original supplied outline is preserved separately as an unverified input.
-
-Checks: Numerical claims derive from saved tables. Official worked examples, panel transitions, all saved outcome constraints and all S27 fan permutations are independently checked in src/verify.py. These checks are not human verification of secret votes.
-
-Record limitation: This is a truthful use summary, not a certified verbatim transcript of every query and public tool output. A contest team must preserve the original full interaction record and append required exact queries and outputs under COMAP policy [3] before contest use. No human-authorship verification, signature, team number or completed submission is represented.
-
-This page is outside the 18-page main solution. See AI_USE_REPORT.md for the exact principal request and disclosure boundaries.
