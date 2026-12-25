@@ -66,20 +66,9 @@ publish_github.ps1    GitHub 创建/推送/远程 commit 校验
 
 主模型用直接拒绝采样而非 MCMC；Rank 点估计取可行样本，避免非凸可行域中均值不满足规则。独立校验复现官方示例、全部样本约束、名单变化和 S27 精确枚举。没有隐藏预测不如基线的结果。
 
-## GitHub 发布
 
-已登录 GitHub 且 Git 凭据可用时，在 PowerShell 运行：
 
-~~~powershell
-.\publish_github.ps1
-# 如希望私有仓库：
-.\publish_github.ps1 -Private
-~~~
-
-脚本默认创建当前登录用户下的公开仓库 mcm2026c-data-with-the-stars，不覆盖已有不同 origin，不强推；成功后验证远程 main 与本地 commit 一致，再写 publication_receipt.json。若没有可用登录，在自己的终端先运行 git credential-manager github login --device；不要将 token 发到聊天或提交到仓库。
-
-## 来源、权利与 AI
+## 来源、权利
 
 官方原文件见 [来源核验](references/official_sources.md) 与 [下载器](src/download_data.py)。本地交付包含原文件，公共 Git 仓库忽略官方 PDF/CSV 与下载网页，以免对它们误作开源许可。COMAP 保留官方题面、数据与政策的原权利。项目不改变原始资料的授权条件。
 
-本项目的原创程序代码按 MIT 许可；报告、派生结果及第三方材料不适用该代码许可。AI 实质参与了建模、代码、计算检查和写作。当前是研究报告，不是已完成的官方参赛提交；实际参赛团队仍需审阅结论、填写真实队号并按政策保留和补齐完整 AI 查询/输出记录。
